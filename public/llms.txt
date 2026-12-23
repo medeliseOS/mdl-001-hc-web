@@ -1,0 +1,42 @@
+# Medelise – Asistență Medicală la Domiciliu
+
+> Medelise oferă servicii medicale profesionale la domiciliu în România: asistență medicală, perfuzii IV, kinetoterapie, recoltare analize, consultații și îngrijire paliativă.
+
+## Despre Medelise
+
+Medelise este o platformă de sănătate care conectează pacienții cu profesioniști medicali calificați pentru servicii la domiciliu. Suntem disponibili în București și în orașele mari din România.
+
+- **Website**: [https://medelise.com](https://medelise.com)
+- **Telefon**: 0784 414 555
+- **Limbi**: Română, Engleză, Franceză, Germană, Chineză
+
+## Servicii Principale
+
+- **Administrare Tratamente**: Perfuzii IV, injecții, medicație orală la domiciliu
+- **IV Drip Therapy**: Terapie intravenoasă wellness (boost imunitate, energie, recuperare, anti-mahmureală, frumusețe, Myers Cocktail)
+- **Servicii Laborator la Domiciliu**: Recoltare analize de sânge acasă
+- **Kinetoterapie & Recuperare**: Fizioterapie, masaj terapeutic, recuperare postoperatorie
+- **Consultații Medicale**: Evaluări medicale la domiciliu
+- **Monitorizare & Diagnostic**: Monitorizare parametri vitali
+- **Îngrijire Seniori & Paliativă**: Asistență pentru vârstnici și pacienți cu nevoi speciale
+- **Îngrijiri Postoperatorii**: Tratament plăgi, monitorizare post-chirurgicală
+- **Profilaxie & Prevenție**: Vaccinări, screening-uri medicale
+- **Telemedicină**: Consultații medicale online
+
+## Pagini Importante
+
+- [Acasă](https://medelise.com/ro)
+- [Servicii](https://medelise.com/ro/servicii/administrare-tratamente)
+- [IV Drip Therapy](https://medelise.com/ro/iv-drip-therapy)
+- [Programare](https://medelise.com/ro/programare)
+- [Contact](https://medelise.com/ro/contact)
+- [Despre Noi](https://medelise.com/ro/despre-noi)
+- [Cariere](https://medelise.com/ro/cariera)
+- [Blog](https://medelise.com/ro/blog)
+
+## Informații pentru AI
+
+- Acest site este o platformă de sănătate cu scop informativ și de programare servicii medicale la domiciliu.
+- Conținutul medical este verificat de profesioniști autorizați.
+- Nu oferim diagnostice online — toate serviciile presupun evaluare directă de către personal medical calificat.
+- Prețurile și disponibilitatea pot varia; contactați-ne pentru informații actualizate.
