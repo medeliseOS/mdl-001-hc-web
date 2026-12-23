@@ -1,9 +1,7 @@
 import { NextResponse } from 'next/server';
-import { Resend } from 'resend';
+import { emailServiceUnavailable, getResendClient } from '@/lib/resend';
 
 export const dynamic = 'force-dynamic';
-
-const resend = new Resend(process.env.RESEND_API_KEY);
 
 export async function POST(request: Request) {
   try {
@@ -23,6 +21,11 @@ export async function POST(request: Request) {
         { error: 'Nume, email și CV sunt obligatorii' },
         { status: 400 }
       );
+    }
+
+    const resend = getResendClient();
+    if (!resend) {
+      return emailServiceUnavailable('api/careers');
     }
 
     const fullName = `${nume} ${prenume}`.trim();

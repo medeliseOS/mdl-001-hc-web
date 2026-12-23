@@ -1,9 +1,7 @@
 import { NextResponse } from 'next/server';
-import { Resend } from 'resend';
+import { emailServiceUnavailable, getResendClient } from '@/lib/resend';
 
 export const dynamic = 'force-dynamic';
-
-const resend = new Resend(process.env.RESEND_API_KEY);
 
 export async function POST(request: Request) {
   try {
@@ -16,6 +14,11 @@ export async function POST(request: Request) {
         { error: 'Email is required' },
         { status: 400 }
       );
+    }
+
+    const resend = getResendClient();
+    if (!resend) {
+      return emailServiceUnavailable('api/newsletter');
     }
 
     // 1. Send internal notification (optional, or add to a DB/Resend Audience later)
